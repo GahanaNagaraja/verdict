@@ -1,0 +1,31 @@
+[project]
+name = "verdict-ab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Gahana Nagaraja", email = "gahananagaraj@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+]
+
+[project.scripts]
+verdict-ab = "verdict_ab:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.170.35",
+    "mypy>=2.4.1",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
